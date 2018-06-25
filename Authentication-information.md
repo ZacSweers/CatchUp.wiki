@@ -22,7 +22,12 @@ catchup_signing_alias=
 catchup_signing_store_password=
 catchup_signing_key_password=
 catchup_bugsnag_key=
+
+# Imgur is also a dual access token, and also not a service enabled by default. 
+# In debug builds, screenshots in crash reports are (optionally) uploaded to imgur and posted with the issue.
+# So if you want to do that, you need upload permission in your token. Otherwise just read is fine
 catchup_imgur_access_token=
+
 catchup_news_api_api_key=
 catchup_unsplash_api_key=
 ```
